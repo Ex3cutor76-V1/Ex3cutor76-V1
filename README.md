@@ -1,6 +1,7 @@
 # Ex3cutor76
 
-Olá! Eu me chamo Ex3cutor76, sou estudante do ensino médio e gosto de utilizar a programação como uma forma de expressão.
+Olá! Eu me chamo Matheus, sou um estudante do ensino médio e gosto de utilizar a programação como uma forma de expressão.
+Estou em busca de melhores oportunidades para a vaga de jovem aprendiz.
 
 Meus projetos são majoritariamente voltados para ambientes Linux e, em sua maioria, surgiram da curiosidade de entender como as coisas funcionam por baixo das abstrações.
 
