@@ -1,6 +1,6 @@
 # Ex3cutor76
 
-Olá! Eu me chamo Matheus, sou um estudante do ensino médio e gosto de utilizar a programação como uma forma de expressão normalmente, mas, estou em busca de melhores oportunidades para a vaga de jovem aprendiz.
+Olá! Sou um estudante autodidata e gosto de utilizar a programação como uma forma de expressão normalmente, mas, estou em busca de melhores oportunidades para a vaga de jovem aprendiz ou estágio.
 
 Meus projetos são majoritariamente voltados para ambientes Linux e, em sua maioria, surgiram da curiosidade de entender como as coisas funcionam por baixo das abstrações.
 
@@ -14,7 +14,7 @@ A maior parte dos meus scripts estão relacionados a:
 - Ambientes Linux;
 - Automação e administração de sistemas.
 
-E não, a maioria desses projetos não é trabalho escolar!
+E não, a maioria desses projetos não é trabalho escolar! Apesar de eu ter feito na época escolar, são projetos pessoais de pura curiosidade e estudo autodidata.
 
 Na verdade, são projetos que desenvolvi por iniciativa própria, através de estudos independentes e curiosidade. Além de construir essas ferramentas, procuro estudá-las constantemente, compreender seu funcionamento e aprimorá-las conforme adquiro novos conhecimentos.
 
@@ -45,6 +45,10 @@ Minha primeira distribuição Linux, baseada no Debian 13 (Trixie), seguindo a f
 ### [DPN](https://github.com/Ex3cutor76-V1/DeByte-Protocol-Network)
 
 DPN é uma ferramenta que desenvolvi para realizar testes de rede e apresentar seus resultados em linguagem natural, facilitando a compreensão das informações sem poluir excessivamente a saída do terminal.
+
+### [P-Stat](https://github.com/Ex3cutor76-V1/P-Stat)
+
+P-Stat é um monitor de processos que criei em bash, usando a pasta /proc do sistema Linux.
 
 ---
 
